@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Quotes</title>
+
+  <style>
+    .container {
+      border: 2px solid #8ac926;
+      border-radius: 10px;
+      background: #242423;
+      width: 500px;
+      max-width: 90%;
+      margin: 20px 0;
+      box-sizing: border-box;
+    }
+
+    .text {
+      padding: 0.5rem;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+    }
+
+    .question {
+      color: #ffca3a;
+    }
+
+    .question b {
+      color: red;
+    }
+
+    .author {
+      color: #8ac926;
+      font-size: 16px;
+      text-align: right;
+      margin-top: 15px;
+    }
+
+    @media (max-width: 425px) {
+      .container {
+        width: 80%;
+      }
+
+      .text {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container" id="qna">
+    <div class="text">
+      <p class="question" id="question"></p>
+      <p class="author" id="author"></p>
+    </div>
+  </div>
+
+  <script>
+const quotes = [
+  { quote: "Believe you can and you're halfway there.", author: "Theodore Roosevelt" },
+  { quote: "It always seems impossible until it's done.", author: "Nelson Mandela" },
+  { quote: "The future depends on what you do today.", author: "Mahatma Gandhi" },
+  { quote: "Great things never come from comfort zones.", author: "Unknown" },
+  { quote: "Dream big and dare to fail.", author: "Norman Vaughan" },
+  { quote: "The secret of getting ahead is getting started.", author: "Mark Twain" },
+  { quote: "Don't watch the clock; do what it does. Keep going.", author: "Sam Levenson" },
+  { quote: "Everything you've ever wanted is on the other side of fear.", author: "George Addair" },
+  { quote: "Act as if what you do makes a difference. It does.", author: "William James" },
+  { quote: "Success is not final, failure is not fatal.", author: "Winston Churchill" },
+  { quote: "You are never too old to set another goal or dream a new dream.", author: "C. S. Lewis" },
+  { quote: "It does not matter how slowly you go as long as you do not stop.", author: "Confucius" },
+  { quote: "What we think, we become.", author: "Buddha" },
+  { quote: "Do what you can, with what you have, where you are.", author: "Theodore Roosevelt" },
+  { quote: "Turn your wounds into wisdom.", author: "Oprah Winfrey" },
+  { quote: "The best way out is always through.", author: "Robert Frost" },
+  { quote: "Nothing will work unless you do.", author: "Maya Angelou" },
+  { quote: "You miss 100% of the shots you don't take.", author: "Wayne Gretzky" },
+  { quote: "If opportunity doesn't knock, build a door.", author: "Milton Berle" },
+  { quote: "Difficulties in life are intended to make us better, not bitter.", author: "Dan Reeves" },
+  { quote: "Happiness is not by chance, but by choice.", author: "Jim Rohn" },
+  { quote: "The only limit to our realization of tomorrow is our doubts of today.", author: "Franklin D. Roosevelt" },
+  { quote: "Small deeds done are better than great deeds planned.", author: "Peter Marshall" },
+  { quote: "Be so good they can't ignore you.", author: "Steve Martin" },
+  { quote: "Great things are done by a series of small things brought together.", author: "Vincent van Gogh" },
+  { quote: "You must be the change you wish to see in the world.", author: "Mahatma Gandhi" },
+  { quote: "Keep your face always toward the sunshine, and shadows will fall behind you.", author: "Walt Whitman" },
+  { quote: "The harder you work for something, the greater you'll feel when you achieve it.", author: "Unknown" },
+  { quote: "Don't let yesterday take up too much of today.", author: "Will Rogers" },
+  { quote: "Your only limit is your mind.", author: "Unknown" }
+];
+
+    let previousQuote = -1;
+
+    function randomQuote() {
+      let index;
+
+      do {
+        index = Math.floor(Math.random() * quotes.length);
+      } while (index === previousQuote);
+
+      previousQuote = index;
+
+      document.getElementById("question").innerHTML =
+        "<b></b> " + quotes[index].quote;
+
+      document.getElementById("author").textContent =
+        "— " + quotes[index].author;
+    }
+
+    randomQuote();
+  </script>
+
+</body>
+</html>
