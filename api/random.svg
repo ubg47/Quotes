@@ -1,1 +1,10 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="150" viewBox="0 0 500 150">
+  <rect width="500" height="150" rx="12" fill="#242423"/>
+  <text x="250" y="65" text-anchor="middle" fill="#8ac926" font-size="22">
+    Random Quote
+  </text>
+  <text x="250" y="100" text-anchor="middle" fill="white" font-size="14">
+    Your quote will appear here!
+  </text>
+</svg>
