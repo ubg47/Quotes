@@ -1,10 +1,12 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="150" viewBox="0 0 500 150">
-  <rect width="500" height="150" rx="12" fill="#242423"/>
-  <text x="250" y="65" text-anchor="middle" fill="#8ac926" font-size="22">
-    Random Quote
-  </text>
-  <text x="250" y="100" text-anchor="middle" fill="white" font-size="14">
-    Your quote will appear here!
-  </text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="500" height="161" viewBox="0 0 500 161">
+    <rect x="1" y="1" width="498" height="159"
+    rx="10" fill="#242423" stroke="#8ac926" stroke-width="2"/>
+    <text x="25" y="54" font-family="Arial"
+    font-size="18" fill="#ffca3a"><tspan x="25" dy="0">Great things are done by a series of small</tspan>
+<tspan x="25" dy="25">things brought together.</tspan>
+</text>
+    <text x="475" y="134" text-anchor="end"
+    font-family="Arial" font-size="16" fill="#8ac926">
+    — Vincent van Gogh</text>
+    </svg>
