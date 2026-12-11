@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-    width="500" height="145" viewBox="0 0 500 145">
-    <rect x="1" y="1" width="498" height="143"
+    width="500" height="161" viewBox="0 0 500 161">
+    <rect x="1" y="1" width="498" height="159"
     rx="10" fill="#242423" stroke="#8ac926" stroke-width="2"/>
     <text x="25" y="54" font-family="Arial"
-    font-size="18" fill="#ffca3a"><tspan x="25" dy="0">Nothing will work unless you do.</tspan>
+    font-size="18" fill="#ffca3a"><tspan x="25" dy="0">You are never too old to set another goal or</tspan>
+<tspan x="25" dy="25">dream a new dream.</tspan>
 </text>
-    <text x="475" y="109" text-anchor="end"
+    <text x="475" y="134" text-anchor="end"
     font-family="Arial" font-size="16" fill="#8ac926">
-    — Maya Angelou</text>
+    — C. S. Lewis</text>
     </svg>
